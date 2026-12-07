@@ -1,0 +1,2 @@
+# ATMOS — PRODIGY_WD_05
+Weather dashboard built with HTML, CSS and JavaScript. Uses Open-Meteo forecast and geocoding APIs, no API key required for non-commercial use. Internet access is required. Open index.html using VS Code Live Server. Location detection requires permission and localhost or HTTPS. Search by city, switch temperature units, and view current weather and seven-day forecast. The default city is Mumbai; ambiguous city searches use the first result. API attribution is displayed in the app.
